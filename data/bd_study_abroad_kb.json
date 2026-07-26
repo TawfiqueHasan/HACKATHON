@@ -1,0 +1,912 @@
+[
+  {
+    "id": "usa_f1_visa_overview",
+    "text": "যুক্তরাষ্ট্রে পড়াশোনার জন্য F-1 স্টুডেন্ট ভিসা প্রয়োজন। প্রথমে SEVP অনুমোদিত স্কুল থেকে ভর্তির অফার (I-20 ফর্ম) পেতে হবে। এরপর SEVIS ফি $350 পরিশোধ করে DS-160 আবেদন পূরণ করতে হয়। এরপর MRV ভিসা ফি $185 জমা দিতে হয় এবং US এম্বাসি ঢাকায় ইন্টারভিউয়ের তারিখ নিতে হয়। ইন্টারভিউতে I-20, DS-160 কনফার্মেশন, পাসপোর্ট, ব্যাংক স্টেটমেন্ট, একাডেমিক ট্রান্সক্রিপ্ট, ইংরেজি দক্ষতার প্রমাণ (IELTS/TOEFL/Duolingo) নিতে হবে। মোট প্রসেসিং সময় সাধারণত ৪ থেকে ৮ সপ্তাহ।",
+    "metadata": {
+      "country": "USA",
+      "topic": "visa_process",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
+      "source_name": "US Department of State"
+    }
+  },
+  {
+    "id": "usa_visa_fees",
+    "text": "যুক্তরাষ্ট্রে স্টুডেন্ট ভিসার জন্য প্রধান খরচগুলো হলো: SEVIS I-901 ফি ৩৫০ ডলার (প্রায় ৪২ হাজার টাকা), MRV ভিসা এপ্লিকেশন ফি ১৮৫ ডলার (প্রায় ২২ হাজার টাকা)। এছাড়া কিছু ক্ষেত্রে ভিসা ইস্যুয়েন্স ফি (reciprocity fee) থাকতে পারে যা বাংলাদেশি নাগরিকদের জন্য প্রযোজ্য নয়। মেডিকেল টেস্ট (কিছু ইউনিভার্সিটির প্রয়োজনে) ৩ থেকে ৫ হাজার টাকা। কুরিয়ার ফি ও পাসপোর্ট রিটার্ন চার্জ প্রায় ১৫০০ টাকা।",
+    "metadata": {
+      "country": "USA",
+      "topic": "visa_fees",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.ustraveldocs.com/bd/",
+      "source_name": "US Travel Docs Bangladesh"
+    }
+  },
+  {
+    "id": "usa_tuition_ranges",
+    "text": "যুক্তরাষ্ট্রে টিউশন ফি ইউনিভার্সিটির ধরন অনুযায়ী বিভিন্ন। পাবলিক ইউনিভার্সিটি (state school) ইন্টারন্যাশনাল স্টুডেন্টদের জন্য বছরে ১৫ হাজার থেকে ৩৫ হাজার ডলার (১৮ থেকে ৪২ লাখ টাকা)। প্রাইভেট ইউনিভার্সিটি (Harvard, MIT, Stanford) বছরে ৫০ হাজার থেকে ৬৫ হাজার ডলার (৬০ থেকে ৭৮ লাখ টাকা)। কমিউনিটি কলেজ বছরে ৮ হাজার থেকে ১৫ হাজার ডলার। মাস্টার্স প্রোগ্রামে টিএ (Teaching Assistant) বা আরএ (Research Assistant) পেলে টিউশন ছাড় ও মাসিক স্টাইপেন্ড পাওয়া যায়।",
+    "metadata": {
+      "country": "USA",
+      "topic": "tuition",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://educationusa.state.gov/foreign-institutions-and-governments/us-higher-education-professionals",
+      "source_name": "EducationUSA"
+    }
+  },
+  {
+    "id": "usa_opt_cpt",
+    "text": "F-1 ভিসাধারী শিক্ষার্থীরা পড়াশোনার সময় CPT (Curricular Practical Training) এর মাধ্যমে কোর্স-সম্পর্কিত ইন্টার্নশিপ করতে পারে। গ্র্যাজুয়েশনের পর OPT (Optional Practical Training) এর অধীনে ১২ মাস কাজের অনুমতি পাওয়া যায়। STEM ডিগ্রি হলে OPT এ ২৪ মাস এক্সটেনশন সুবিধা আছে, অর্থাৎ মোট ৩৬ মাস কাজের সুযোগ। এই সময়ে H-1B ওয়ার্ক ভিসার জন্য এমপ্লয়ার স্পন্সরশিপ পেতে পারলে দীর্ঘমেয়াদী থাকার সুযোগ তৈরি হয়।",
+    "metadata": {
+      "country": "USA",
+      "topic": "work_authorization",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+      "source_name": "USCIS"
+    }
+  },
+  {
+    "id": "usa_fulbright_bd",
+    "text": "Fulbright Foreign Student Program বাংলাদেশি শিক্ষার্থীদের জন্য সম্পূর্ণ ফান্ডেড মাস্টার্স ও পিএইচডি স্কলারশিপ প্রদান করে। এটি টিউশন ফি, মাসিক স্টাইপেন্ড, স্বাস্থ্য বীমা, বিমান ভাড়া সবকিছু কভার করে। বাংলাদেশে আবেদন US Embassy Dhaka এর মাধ্যমে হয়। যোগ্যতা: বাংলাদেশি নাগরিক, ব্যাচেলর ডিগ্রি (CGPA 3.0+), TOEFL/IELTS স্কোর, ২ বছরের কাজের অভিজ্ঞতা (বেশিরভাগ ফিল্ডে)। আবেদন ডেডলাইন প্রতি বছর মে-জুন মাসে। ফুলব্রাইট নেওয়ার শর্ত হলো পড়াশোনা শেষে ২ বছর দেশে ফিরে আসতে হবে।",
+    "metadata": {
+      "country": "USA",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://bd.usembassy.gov/education-culture/fulbright-program/",
+      "source_name": "US Embassy Dhaka"
+    }
+  },
+  {
+    "id": "usa_bank_statement",
+    "text": "যুক্তরাষ্ট্রের F-1 ভিসার জন্য প্রথম বছরের পুরো খরচ (টিউশন + লিভিং) দেখানোর জন্য ব্যাংক স্টেটমেন্ট প্রয়োজন। সাধারণত ৩০ হাজার থেকে ৭০ হাজার ডলার (৩৬ থেকে ৮৪ লাখ টাকা) দেখাতে হয়, ইউনিভার্সিটির I-20 তে উল্লিখিত এস্টিমেটেড কস্ট অনুযায়ী। স্পনসর বাবা-মা, ভাই-বোন, চাচা-মামা হতে পারেন। ব্যাংক স্টেটমেন্ট কমপক্ষে ৬ মাসের হতে হবে এবং শেষ ৩ মাসে টাকার পরিমাণ স্থিতিশীল থাকতে হবে। হঠাৎ বড় ডিপোজিট (money dump) ভিসা অফিসাররা সন্দেহের চোখে দেখেন।",
+    "metadata": {
+      "country": "USA",
+      "topic": "financial_proof",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
+      "source_name": "US Department of State"
+    }
+  },
+  {
+    "id": "usa_top_universities",
+    "text": "যুক্তরাষ্ট্রে টপ রিসার্চ ইউনিভার্সিটি: MIT, Stanford, Harvard, UC Berkeley, Caltech (STEM এ বিখ্যাত)। ব্যবসা প্রশাসন (MBA) এর জন্য: Wharton, Harvard Business School, Booth Chicago, Kellogg। বাংলাদেশি শিক্ষার্থীদের কাছে জনপ্রিয় ফান্ডিং সহকারে: Texas A&M, University of Texas at Dallas, Michigan State, Ohio State, Wayne State, Georgia State, University of South Florida, Texas Tech। এসব ইউনিভার্সিটি প্রায়ই মাস্টার্স/পিএইচডি লেভেলে ফুল ফান্ডিং (TA/RA) দেয়।",
+    "metadata": {
+      "country": "USA",
+      "topic": "universities",
+      "cost_level": "high",
+      "education_level": "masters",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.usnews.com/best-colleges",
+      "source_name": "US News Rankings"
+    }
+  },
+  {
+    "id": "usa_h1b_pathway",
+    "text": "মাস্টার্স/ব্যাচেলর শেষ করে OPT এর মধ্যে চাকরি পেলে এমপ্লয়ার H-1B ওয়ার্ক ভিসার জন্য পিটিশন করতে পারেন। H-1B এর জন্য বার্ষিক লটারি হয় (মার্চ মাসে)। US মাস্টার্স ডিগ্রিধারীদের জন্য আলাদা কোটা (২০ হাজার) থাকায় সিলেকশনের সম্ভাবনা বেশি। H-1B পাওয়া গেলে ৩ বছর মেয়াদ, আরো ৩ বছর এক্সটেনশন সম্ভব। এরপর গ্রিন কার্ড (স্থায়ী বসবাসের জন্য) স্পনসরশিপের সুযোগ। H-1B লটারিতে সিলেক্ট না হলে O-1, L-1, বা কানাডায় স্থানান্তরের বিকল্প বিবেচনা করা যায়।",
+    "metadata": {
+      "country": "USA",
+      "topic": "work_visa",
+      "cost_level": "high",
+      "education_level": "masters",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations",
+      "source_name": "USCIS"
+    }
+  },
+  {
+    "id": "usa_interview_tips_dhaka",
+    "text": "US Embassy Dhaka তে F-1 ভিসা ইন্টারভিউ সাধারণত ৩ থেকে ৫ মিনিটের হয়। মূল প্রশ্ন: কেন এই ইউনিভার্সিটি? কেন এই মেজর? কে টাকা দিচ্ছে? পড়া শেষে কী করবেন? বাংলাদেশে ফিরবেন কেন? উত্তর সংক্ষিপ্ত, সরাসরি ও আত্মবিশ্বাসী হতে হবে। ভুল উত্তর: 'কোনো আইডিয়া নেই', 'পরে ঠিক করবো', 'ওখানেই থাকতে চাই'। ভালো উত্তর: নির্দিষ্ট প্রফেসর/রিসার্চ, বাংলাদেশে ফিরে ক্যারিয়ার প্ল্যান, পরিবারের সাথে সংযোগ। কাগজপত্র সাজানো ফোল্ডারে রাখুন, চাওয়া না হলে জোর করে দেখাবেন না।",
+    "metadata": {
+      "country": "USA",
+      "topic": "visa_interview",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://bd.usembassy.gov/visas/",
+      "source_name": "US Embassy Dhaka"
+    }
+  },
+  {
+    "id": "usa_living_costs",
+    "text": "যুক্তরাষ্ট্রে জীবনযাত্রার খরচ শহর অনুযায়ী বিভিন্ন। নিউইয়র্ক, সান ফ্রান্সিসকো, লস অ্যাঞ্জেলেস, বোস্টনে মাসিক খরচ ১৫০০ থেকে ২৫০০ ডলার (১.৮ থেকে ৩ লাখ টাকা)। মিডওয়েস্ট ও দক্ষিণের শহর (টেক্সাস, ওহাইও, মিসিসিপি) এ মাসিক ৮০০ থেকে ১৫০০ ডলার (১ থেকে ১.৮ লাখ টাকা)। বাসা ভাড়া (রুমমেট সহ): ৪০০-৯০০ ডলার। খাবার ৩০০-৫০০ ডলার। ইউটিলিটি ও ইন্টারনেট ১০০-১৫০ ডলার। স্বাস্থ্য বীমা মাসিক ১০০-২০০ ডলার (বাধ্যতামূলক)।",
+    "metadata": {
+      "country": "USA",
+      "topic": "living_costs",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://educationusa.state.gov/",
+      "source_name": "EducationUSA"
+    }
+  },
+  {
+    "id": "uk_student_visa",
+    "text": "যুক্তরাজ্যে (UK) পড়াশোনার জন্য Student Visa (পূর্বে Tier 4) প্রয়োজন। প্রথমে UK ইউনিভার্সিটি থেকে CAS (Confirmation of Acceptance for Studies) নিতে হবে। এরপর UKVI ফর্ম পূরণ করে, ভিসা ফি £৪৯০ (প্রায় ৭২ হাজার টাকা), Immigration Health Surcharge (IHS) £৭৭৬/বছর (৯৩ হাজার টাকা) এবং টিবি টেস্ট (IOM Dhaka থেকে, ৬৫০০ টাকা) করাতে হবে। বায়োমেট্রিক এনরোলমেন্ট VFS Dhaka তে। প্রসেসিং সময় ৩ থেকে ৬ সপ্তাহ। প্রায়োরিটি সার্ভিস (৫ দিন) আছে অতিরিক্ত £৫০০ দিয়ে।",
+    "metadata": {
+      "country": "UK",
+      "topic": "visa_process",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.gov.uk/student-visa",
+      "source_name": "UK Government"
+    }
+  },
+  {
+    "id": "uk_financial_proof",
+    "text": "UK স্টুডেন্ট ভিসার জন্য কমপক্ষে ২৮ দিন ধরে ব্যাংকে থাকা ফান্ড দেখাতে হবে। প্রয়োজনীয় পরিমাণ: টিউশন ফির অবশিষ্ট + লন্ডনের ভেতরে হলে মাসিক £১৪৮৩ (৯ মাসের জন্য ১৩৩৪৭ পাউন্ড), লন্ডনের বাইরে মাসিক £১১৩৬ (৯ মাসের জন্য ১০২২৪ পাউন্ড)। প্রায় ২৫ থেকে ৪০ লাখ টাকা ব্যাংকে ২৮ দিন 'seasoned' থাকতে হবে। বাবা/মা স্পনসর হলে জন্ম সনদ ও sponsor letter দিতে হয়। শেষ ৩১ দিনের স্টেটমেন্ট গ্রহণযোগ্য।",
+    "metadata": {
+      "country": "UK",
+      "topic": "financial_proof",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.gov.uk/student-visa/money",
+      "source_name": "UK Government"
+    }
+  },
+  {
+    "id": "uk_tuition_ranges",
+    "text": "UK ইউনিভার্সিটিতে ইন্টারন্যাশনাল টিউশন ফি: আন্ডারগ্র্যাড আর্টস/হিউম্যানিটিজ £১৩,০০০ - £২৩,০০০ (১৫ থেকে ২৭ লাখ টাকা); সায়েন্স/ইঞ্জিনিয়ারিং £১৭,০০০ - £৩২,০০০ (২০ থেকে ৩৮ লাখ টাকা); মেডিসিন £৩৮,০০০+ (৪৫ লাখ+ টাকা)। মাস্টার্স £১৫,০০০ - £৩০,০০০। অক্সব্রিজ ও ইম্পেরিয়াল আরো বেশি। লন্ডনের বাইরের ইউনিভার্সিটি (নর্থাম্প্টন, হাল, সান্ডারল্যান্ড) তুলনামূলক সাশ্রয়ী। বেশিরভাগ মাস্টার্স ১ বছরের হওয়ায় মোট খরচ কম।",
+    "metadata": {
+      "country": "UK",
+      "topic": "tuition",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.ucas.com/finance/undergraduate-tuition-fees-and-student-loans",
+      "source_name": "UCAS"
+    }
+  },
+  {
+    "id": "uk_chevening",
+    "text": "Chevening Scholarship UK সরকারের সম্পূর্ণ ফান্ডেড মাস্টার্স স্কলারশিপ। বাংলাদেশ থেকে প্রতি বছর প্রায় ১৫-২০ জন সিলেক্ট হন। এটি ১ বছরের যেকোনো UK ইউনিভার্সিটির যেকোনো মাস্টার্স প্রোগ্রামের জন্য প্রযোজ্য। কভার করে: টিউশন ফি (£২২,০০০ পর্যন্ত), মাসিক ভাতা, বিমান ভাড়া, ভিসা ফি, IHS, আগমন ভাতা। যোগ্যতা: বাংলাদেশি নাগরিক, ব্যাচেলর ডিগ্রি, ২ বছর (২৮০০ ঘন্টা) কাজের অভিজ্ঞতা, ৩টি ইউনিভার্সিটি চয়েস, লিডারশিপ পটেনশিয়াল। আবেদন সেপ্টেম্বর-নভেম্বরে। শর্ত: পড়া শেষে ২ বছর বাংলাদেশে ফিরে আসা।",
+    "metadata": {
+      "country": "UK",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://www.chevening.org/scholarship/bangladesh/",
+      "source_name": "Chevening Bangladesh"
+    }
+  },
+  {
+    "id": "uk_commonwealth",
+    "text": "Commonwealth Scholarship বাংলাদেশি শিক্ষার্থীদের জন্য UK এর আরেকটি ফুল ফান্ডেড স্কলারশিপ। মাস্টার্স ও পিএইচডি লেভেলে দেওয়া হয়। কভার করে: টিউশন, বিমান ভাড়া, মাসিক স্টাইপেন্ড (£১৩৪৭ + লন্ডনে অতিরিক্ত), থিসিস অনুদান। বিশেষত ডেভেলপমেন্ট, পাবলিক হেলথ, সাসটেইনেবিলিটি, গভর্ন্যান্স সেক্টরে ফোকাস। বাংলাদেশ থেকে আবেদন Ministry of Education এর মাধ্যমে হয়। ডেডলাইন সাধারণত অক্টোবর-নভেম্বর।",
+    "metadata": {
+      "country": "UK",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-master-scholarships/",
+      "source_name": "Commonwealth Scholarship Commission"
+    }
+  },
+  {
+    "id": "uk_graduate_route",
+    "text": "UK Graduate Route ভিসা: মাস্টার্স/ব্যাচেলর শেষ করলে আরও ২ বছর UK তে থাকার এবং যেকোনো চাকরি করার অনুমতি। পিএইচডি হলে ৩ বছর। এই ২ বছরের মধ্যে Skilled Worker ভিসায় স্পনসরশিপ পেলে দীর্ঘমেয়াদী থাকা সম্ভব। এই ভিসার জন্য আলাদা আবেদন করতে হয় ইউনিভার্সিটির complete confirmation পাওয়ার পরে। আবেদন ফি £৮২২ + IHS £১০৩৫/বছর। কোনো জব অফার লাগে না, ফ্রি-ল্যান্স বা যেকোনো লেভেলের চাকরি করা যায়।",
+    "metadata": {
+      "country": "UK",
+      "topic": "work_visa",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.gov.uk/graduate-visa",
+      "source_name": "UK Government"
+    }
+  },
+  {
+    "id": "uk_ielts_ukvi",
+    "text": "UK ভিসার জন্য কিছু ইউনিভার্সিটি IELTS UKVI (Secure English Language Test - SELT) চায়, যা সাধারণ IELTS থেকে আলাদা। যেসব ইউনিভার্সিটি নিজেরাই CAS ইস্যু করে (কমপ্লায়েন্স হাই), তারা সাধারণ IELTS বা Duolingo গ্রহণ করে। প্রি-সেশনাল ইংলিশ কোর্সে ভর্তি হলে UKVI বাধ্যতামূলক। বাংলাদেশে UKVI টেস্ট British Council Dhaka ও IDP Dhaka এ হয়। ফি প্রায় ২২ হাজার টাকা (সাধারণ IELTS এর চেয়ে বেশি)। রেজাল্ট TRF এ 'UKVI' স্ট্যাম্প থাকবে।",
+    "metadata": {
+      "country": "UK",
+      "topic": "english_test",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
+      "source_name": "UK Government"
+    }
+  },
+  {
+    "id": "uk_top_universities",
+    "text": "UK এর টপ ইউনিভার্সিটি: Oxford, Cambridge, Imperial College London, LSE, UCL, King's College London, Manchester, Edinburgh, Warwick, Bristol। রাশেল গ্রুপের ২৪টি ইউনিভার্সিটি রিসার্চ-ইনটেনসিভ ও ইন্ডাস্ট্রিতে সম্মানিত। বাংলাদেশি শিক্ষার্থীদের কাছে জনপ্রিয়: Middlesex, Coventry, Leicester, Nottingham Trent, De Montfort, Portsmouth, Northampton (তুলনামূলক সহজ ভর্তি ও কম ফি)। ফান্ডিং সহ পিএইচডি এর জন্য UKRI/DTP স্কলারশিপ দেখুন।",
+    "metadata": {
+      "country": "UK",
+      "topic": "universities",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.thecompleteuniversityguide.co.uk/",
+      "source_name": "Complete University Guide"
+    }
+  },
+  {
+    "id": "uk_tb_test",
+    "text": "UK স্টুডেন্ট ভিসার জন্য ৬ মাসের বেশি স্টাডির ক্ষেত্রে টিবি (যক্ষ্মা) টেস্ট বাধ্যতামূলক। বাংলাদেশে অনুমোদিত ক্লিনিক: IOM Bangladesh (House 13/A, Road 136, Gulshan-1, Dhaka)। ফি ৬৫০০ টাকা (২০২৫ সালে)। এক্স-রে ও প্রয়োজনে স্পুটাম টেস্ট। রিপোর্ট ৩-৫ কর্মদিবসে হাতে পাওয়া যায়। রিপোর্ট ৬ মাসের জন্য বৈধ। ঢাকার বাইরের শিক্ষার্থীদের ঢাকায় এসে করাতে হয়। অগ্রিম অনলাইন বুকিং প্রয়োজন।",
+    "metadata": {
+      "country": "UK",
+      "topic": "medical",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.gov.uk/tb-test-visa/bangladesh",
+      "source_name": "UK Government"
+    }
+  },
+  {
+    "id": "canada_study_permit",
+    "text": "কানাডায় পড়াশোনার জন্য Study Permit প্রয়োজন। প্রথমে DLI (Designated Learning Institution) থেকে ভর্তির চিঠি (Letter of Acceptance) পেতে হবে। আবেদন IRCC ওয়েবসাইটে অনলাইন করতে হয়। ফি: Study Permit CAD ১৫০ (১২ হাজার টাকা), বায়োমেট্রিক CAD ৮৫ (৭ হাজার টাকা)। মেডিকেল এক্সাম বাধ্যতামূলক (IOM Dhaka থেকে, প্রায় ৭ হাজার টাকা)। প্রসেসিং সময় ৮ থেকে ১২ সপ্তাহ। বায়োমেট্রিক ঢাকার VFS Global তে।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "visa_process",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html",
+      "source_name": "IRCC Canada"
+    }
+  },
+  {
+    "id": "canada_sds",
+    "text": "কানাডার SDS (Student Direct Stream) প্রোগ্রাম বাংলাদেশি শিক্ষার্থীদের জন্য দ্রুত ভিসা প্রসেসিং (২০ কর্মদিবসের মধ্যে)। শর্ত: DLI থেকে ভর্তি, IELTS ৬.০ (প্রতিটি ব্যান্ডে) বা TOEFL ৮৩+, প্রথম বছরের টিউশন অগ্রিম পরিশোধ, কানাডিয়ান ব্যাংকে GIC (Guaranteed Investment Certificate) CAD ২০,৬৩৫ (প্রায় ১৭.৫ লাখ টাকা) জমা। এই GIC পরে মাসিক কিস্তিতে পাবেন। ২০২৪ সাল থেকে PAL (Provincial Attestation Letter) লাগে অনেক ক্ষেত্রে। ২০২৫ সালে SDS প্রোগ্রাম বন্ধ হয়েছে এবং এখন সবাই স্ট্যান্ডার্ড স্ট্রিমে আবেদন করছে।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "visa_process",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/direct-stream.html",
+      "source_name": "IRCC Canada"
+    }
+  },
+  {
+    "id": "canada_pgwp",
+    "text": "PGWP (Post-Graduation Work Permit): কানাডায় পড়া শেষ করলে প্রোগ্রামের দৈর্ঘ্য অনুযায়ী ৮ মাস থেকে ৩ বছর পর্যন্ত ওয়ার্ক পারমিট। ২ বছর+ প্রোগ্রাম হলে সাধারণত ৩ বছরের PGWP। এই সময়ে যেকোনো এমপ্লয়ারের অধীনে ফুল-টাইম কাজ করা যায়। PGWP এর অভিজ্ঞতা Express Entry তে CRS স্কোর বাড়ায় এবং স্থায়ী বাসিন্দা (PR) হওয়ার সহজ পথ। ২০২৪-২৫ থেকে PGWP পেতে হলে প্রোগ্রামটি ইলিজিবল ফিল্ড অফ স্টাডিতে হতে হবে (নার্সিং, ট্রেড, STEM, ট্রান্সপোর্ট)।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "work_visa",
+      "cost_level": "medium",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/permit/post-graduation-work-permit-program.html",
+      "source_name": "IRCC Canada"
+    }
+  },
+  {
+    "id": "canada_express_entry",
+    "text": "Express Entry কানাডার স্থায়ী বসবাসের (PR) প্রধান পথ। ২ বছর কানাডিয়ান পড়াশোনা + ১ বছর PGWP এ কাজের অভিজ্ঞতা থাকলে Canadian Experience Class (CEC) এ আবেদন করা যায়। CRS স্কোর ৪৫০+ থাকলে ইনভাইটেশন পাওয়া যায়। বয়স, শিক্ষা, ভাষা (IELTS General), কানাডিয়ান কাজের অভিজ্ঞতা সব মিলিয়ে স্কোর হিসাব হয়। ফ্রেঞ্চ (TEF) থাকলে অতিরিক্ত ৫০ পয়েন্ট। পাশ হলে ৬ মাসের মধ্যে PR ভিসা।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "immigration",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html",
+      "source_name": "IRCC Canada"
+    }
+  },
+  {
+    "id": "canada_tuition_gic",
+    "text": "কানাডিয়ান ইউনিভার্সিটিতে টিউশন ফি: আন্ডারগ্র্যাড CAD ২০,০০০ - ৪০,০০০ (১৭ থেকে ৩৪ লাখ টাকা)/বছর। মাস্টার্স CAD ১৫,০০০ - ৩৫,০০০। কলেজ ডিপ্লোমা CAD ১২,০০০ - ২০,০০০। জীবনযাত্রা মাসিক CAD ১০০০-১৫০০ (৮৫ হাজার - ১.৩ লাখ টাকা)। কম টিউশনের ইউনিভার্সিটি: University of Manitoba, University of Regina, Memorial University Newfoundland, Cape Breton, University of Saskatchewan। মন্ট্রিয়লের ইউনিভার্সিটি (Concordia, McGill) কানাডার সবচেয়ে সাশ্রয়ী বড় শহর।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "tuition",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.educanada.ca/study-plan-etudes/costs-couts.aspx",
+      "source_name": "EduCanada"
+    }
+  },
+  {
+    "id": "canada_top_universities",
+    "text": "কানাডার টপ ইউনিভার্সিটি: University of Toronto, McGill, UBC, McMaster, University of Alberta, Waterloo (কম্পিউটার সায়েন্স/ইঞ্জিনিয়ারিং এর জন্য বিখ্যাত)। মিড-টিয়ার: York, Simon Fraser, Ottawa, Calgary, Dalhousie। বাংলাদেশি শিক্ষার্থীদের কাছে জনপ্রিয় ফান্ডিং সহ মাস্টার্স/পিএইচডি: Memorial University, University of Saskatchewan, University of Regina, University of Manitoba। বেশিরভাগ পিএইচডি প্রোগ্রামে ফুল ফান্ডিং (৪-৫ বছর) দেয়।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "universities",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.macleans.ca/education/university-rankings/",
+      "source_name": "Maclean's University Rankings"
+    }
+  },
+  {
+    "id": "australia_visa_500",
+    "text": "অস্ট্রেলিয়ায় পড়ার জন্য Subclass 500 (Student) ভিসা। CoE (Confirmation of Enrolment) নিতে হবে অস্ট্রেলিয়ান ইনস্টিটিউট থেকে। ভিসা ফি AUD ১৬০০ (প্রায় ১.৩ লাখ টাকা)। OSHC (Overseas Student Health Cover) বাধ্যতামূলক। GTE (Genuine Temporary Entrant) স্টেটমেন্ট লিখতে হয়। ফাইন্যান্সিয়াল ক্যাপাসিটি: প্রথম বছরের টিউশন + লিভিং AUD ২৯,৭১০ + রিটার্ন এয়ারফেয়ার AUD ২৫০০ = প্রায় ২৭ লাখ টাকা দেখাতে হবে। প্রসেসিং সময় ৪ থেকে ৮ সপ্তাহ।",
+    "metadata": {
+      "country": "Australia",
+      "topic": "visa_process",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "source_name": "Australian Department of Home Affairs"
+    }
+  },
+  {
+    "id": "australia_tuition_living",
+    "text": "অস্ট্রেলিয়ায় ইন্টারন্যাশনাল টিউশন: আন্ডারগ্র্যাড AUD ২০,০০০ - ৪৫,০০০ (১৬ থেকে ৩৭ লাখ টাকা)/বছর। মাস্টার্স AUD ২২,০০০ - ৫০,০০০। মেডিসিন/ডেন্টাল AUD ৬০,০০০+। জীবনযাত্রা: সিডনি/মেলবোর্নে মাসিক AUD ১৮০০-২৫০০, ছোট শহরে ১৪০০-১৮০০। OSHC বছরে AUD ৫০০-৭০০। বাংলাদেশি শিক্ষার্থীদের কাছে জনপ্রিয়: Deakin University, Federation University, La Trobe, Charles Darwin, University of Southern Queensland, Curtin, Edith Cowan (তুলনামূলক সহজ ভর্তি ও PSW সুবিধা)।",
+    "metadata": {
+      "country": "Australia",
+      "topic": "tuition",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.studyaustralia.gov.au/en/plan-your-studies/living-costs",
+      "source_name": "Study Australia"
+    }
+  },
+  {
+    "id": "australia_awards",
+    "text": "Australia Awards Scholarship বাংলাদেশি শিক্ষার্থীদের জন্য অস্ট্রেলিয়ার সরকারি ফুল ফান্ডেড স্কলারশিপ। মাস্টার্স ও ভিআর কোর্সে দেওয়া হয়। কভার করে: টিউশন, রিটার্ন এয়ারফেয়ার, প্রি-কোর্স ইংলিশ ট্রেনিং, OSHC, মাসিক স্টাইপেন্ড, এস্টাব্লিশমেন্ট এলাউন্স। প্রায়োরিটি সেক্টর: হেলথ, এডুকেশন, এগ্রিকালচার, গভর্ন্যান্স, ইকোনমিক গ্রোথ। যোগ্যতা: বাংলাদেশি নাগরিক, ২৫-৫০ বছর, ব্যাচেলর ডিগ্রি, ২ বছরের কাজের অভিজ্ঞতা, IELTS ৬.৫+। ডেডলাইন প্রতি বছর এপ্রিল-জুন। শর্ত: পড়া শেষে ২ বছর বাংলাদেশে ফিরতে হবে।",
+    "metadata": {
+      "country": "Australia",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://www.australiaawardsbangladesh.org/",
+      "source_name": "Australia Awards Bangladesh"
+    }
+  },
+  {
+    "id": "australia_psw",
+    "text": "অস্ট্রেলিয়া Temporary Graduate Visa (Subclass 485) দুই ধরনের: Post-Study Work stream (ব্যাচেলর/মাস্টার্স/পিএইচডি) ২ থেকে ৪ বছর, Graduate Work stream (স্কিলড অকুপেশন) ১৮ মাস। ২০২৪ সালে ব্যাচেলর ২ বছর, মাস্টার্স ৩ বছর, পিএইচডি ৪ বছর। আঞ্চলিক (regional) ক্যাম্পাসে পড়া হলে অতিরিক্ত ১-২ বছর। এই সময়ে যেকোনো কাজ করা যায় এবং স্কিলড ইন্ডিপেন্ডেন্ট (189) বা স্পনসর্ড (190) ভিসা এর মাধ্যমে PR এ যেতে পারে।",
+    "metadata": {
+      "country": "Australia",
+      "topic": "work_visa",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+      "source_name": "Australian Department of Home Affairs"
+    }
+  },
+  {
+    "id": "australia_top_universities",
+    "text": "অস্ট্রেলিয়ার Group of Eight (Go8) হলো টপ ৮ রিসার্চ ইউনিভার্সিটি: University of Melbourne, ANU, University of Sydney, UNSW, Monash, University of Queensland, University of Western Australia, University of Adelaide। বাংলাদেশি শিক্ষার্থীদের কাছে জনপ্রিয় ফান্ডিং সহকারে: Deakin, Griffith, RMIT, Queensland University of Technology, Curtin, La Trobe। রিজিওনাল ক্যাম্পাসে (Federation, Charles Darwin, University of Southern Queensland) পড়লে PR পয়েন্ট বেশি পাওয়া যায়।",
+    "metadata": {
+      "country": "Australia",
+      "topic": "universities",
+      "cost_level": "high",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.qs.com/rankings/",
+      "source_name": "QS Rankings"
+    }
+  },
+  {
+    "id": "australia_work_rights",
+    "text": "অস্ট্রেলিয়ায় স্টুডেন্ট ভিসাধারী পড়াশোনার সময় প্রতি ২ সপ্তাহে ৪৮ ঘন্টা (২০২৩ সাল থেকে) কাজের অনুমতি। ছুটির সময় আনলিমিটেড। ন্যূনতম মজুরি AUD ২৪.১০/ঘন্টা (২০২৪)। জনপ্রিয় স্টুডেন্ট জব: রেস্টুরেন্ট, রিটেইল, রাইড শেয়ার, ক্লিনিং, ফুড ডেলিভারি (Uber Eats, DoorDash)। TFN (Tax File Number) নিতে হবে কাজ শুরু করার আগে। মাসিক আয় সাধারণত AUD ১২০০-২০০০, যা মূলত বাসা ভাড়া + খাবারের খরচ কভার করে।",
+    "metadata": {
+      "country": "Australia",
+      "topic": "student_work",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/work-conditions",
+      "source_name": "Australian Department of Home Affairs"
+    }
+  },
+  {
+    "id": "germany_no_tuition",
+    "text": "জার্মানির পাবলিক ইউনিভার্সিটিতে অধিকাংশ প্রোগ্রামে টিউশন ফি নেই - শুধুমাত্র প্রতি সেমিস্টারে সেমিস্টার কন্ট্রিবিউশন €১৫০-৩৫০ (১৮ থেকে ৪২ হাজার টাকা), যাতে পাবলিক ট্রান্সপোর্ট পাস অন্তর্ভুক্ত। ব্যতিক্রম: বাডেন-ভুর্টেমবার্গ রাজ্যে নন-EU শিক্ষার্থীদের €১৫০০/সেমিস্টার (নিয়ম চলমান)। মাস্টার্স ইংরেজি মাধ্যমে অনেক প্রোগ্রাম উপলব্ধ (DAAD ওয়েবসাইটে সার্চ করুন)। পিএইচডি ইউনিভার্সিটিতে সাধারণত ফুল ফান্ডেড (রিসার্চ অ্যাসিস্ট্যান্টশিপ)।",
+    "metadata": {
+      "country": "Germany",
+      "topic": "tuition",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.study-in-germany.de/en/plan-your-studies/requirements/tuition-fees_27650.php",
+      "source_name": "Study in Germany"
+    }
+  },
+  {
+    "id": "germany_blocked_account",
+    "text": "জার্মানির স্টুডেন্ট ভিসার জন্য Blocked Account (Sperrkonto) এ €১১,২০৮ (২০২৪ সালে, প্রায় ১৪.৫ লাখ টাকা) জমা রাখতে হবে। এটি ১২ মাসের লিভিং কস্ট। জনপ্রিয় প্রোভাইডার: Fintiba, Expatrio, Deutsche Bank। মাসিক €৯৩৪ উইথড্র করতে পারবেন। ভিসা আবেদন German Embassy Dhaka তে। ভিসা ফি €৭৫ (৯ হাজার টাকা)। ভিসা টাইপ: Type D (national visa)। প্রসেসিং সময় ৮ থেকে ১২ সপ্তাহ। প্রয়োজনীয় কাগজপত্র: APS Certificate (বাংলাদেশি শিক্ষার্থীদের জন্য বাধ্যতামূলক)।",
+    "metadata": {
+      "country": "Germany",
+      "topic": "financial_proof",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.germany.info/us-en/service/03-Visa/blocked-account/959676",
+      "source_name": "German Federal Foreign Office"
+    }
+  },
+  {
+    "id": "germany_daad",
+    "text": "DAAD (German Academic Exchange Service) বাংলাদেশি শিক্ষার্থীদের জন্য জার্মানির প্রধান স্কলারশিপ প্রোভাইডার। জনপ্রিয় প্রোগ্রাম: EPOS Development-Related Postgraduate Courses (মাস্টার্স, প্রায় ৫০+ ইংরেজি প্রোগ্রাম), Helmut-Schmidt Programme (পাবলিক পলিসি), DAAD-STIBET Doctoral। কভার করে: মাসিক €৯৩৪ (মাস্টার্স) / €১২০০ (পিএইচডি), হেলথ ইনস্যুরেন্স, ফ্লাইট, রেন্ট সাবসিডি। যোগ্যতা: ব্যাচেলর ডিগ্রি, ২ বছরের কাজের অভিজ্ঞতা (EPOS), IELTS/TOEFL, মোটিভেশন লেটার। আবেদন বছরে একবার (জুলাই-অক্টোবর)।",
+    "metadata": {
+      "country": "Germany",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+      "source_name": "DAAD"
+    }
+  },
+  {
+    "id": "germany_aps",
+    "text": "APS (Akademische Prüfstelle) সার্টিফিকেট: ২০২৪ সালের নভেম্বর থেকে বাংলাদেশি শিক্ষার্থীদের জন্য জার্মান ইউনিভার্সিটিতে ভর্তি ও ভিসার জন্য APS বাধ্যতামূলক। এটি বাংলাদেশের একাডেমিক সার্টিফিকেট যাচাই করে। আবেদন German Embassy Dhaka তে অনলাইনে। ফি €৭৫। প্রসেসিং সময় ৪ থেকে ৮ সপ্তাহ। প্রয়োজন: SSC, HSC, ব্যাচেলর/মাস্টার্স ট্রান্সক্রিপ্ট ও সার্টিফিকেট, IELTS, পাসপোর্ট। আন্ডারগ্র্যাড আবেদনকারীদের APS ইন্টারভিউ (৩০ মিনিট) দিতে হয়।",
+    "metadata": {
+      "country": "Germany",
+      "topic": "credential_evaluation",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.aps-bangladesh.de/",
+      "source_name": "APS Bangladesh"
+    }
+  },
+  {
+    "id": "germany_work_visa",
+    "text": "জার্মানিতে পড়া শেষ করলে ১৮ মাসের Job Seeker Visa (Aufenthaltserlaubnis zur Arbeitsplatzsuche) পাওয়া যায় চাকরি খুঁজতে। এই সময়ে যেকোনো কাজ করা যায়। চাকরি পেলে EU Blue Card (বছরে €৪৫,৩০০+ বেতনে) বা General Work Permit এ কনভার্ট করা যায়। ৫ বছর পর স্থায়ী বসবাসের অনুমতি (Niederlassungserlaubnis), ৮ বছরে জার্মান নাগরিকত্বের যোগ্যতা। জার্মান ভাষা (B1) শিখলে বেশি সুবিধা।",
+    "metadata": {
+      "country": "Germany",
+      "topic": "work_visa",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.make-it-in-germany.com/en/visa-residence/types/job-seeker-visa",
+      "source_name": "Make it in Germany"
+    }
+  },
+  {
+    "id": "germany_top_universities",
+    "text": "জার্মানির টপ ইউনিভার্সিটি: TU Munich, LMU Munich, Heidelberg, Humboldt Berlin, RWTH Aachen (ইঞ্জিনিয়ারিং), TU Berlin, KIT Karlsruhe, TU Darmstadt। ইংরেজি মাধ্যম মাস্টার্স প্রোগ্রামের জন্য: TU Munich, RWTH Aachen, University of Freiburg, University of Stuttgart, University of Bremen। বাংলাদেশি শিক্ষার্থীদের জন্য জনপ্রিয়: FAU Erlangen, TU Chemnitz, TU Ilmenau, Otto von Guericke Magdeburg, Fachhochschulen (applied sciences)।",
+    "metadata": {
+      "country": "Germany",
+      "topic": "universities",
+      "cost_level": "low",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.daad.de/en/",
+      "source_name": "DAAD"
+    }
+  },
+  {
+    "id": "japan_visa",
+    "text": "জাপানে পড়াশোনার জন্য Student Visa (留学 - Ryugaku)। প্রথমে জাপানি ইনস্টিটিউট থেকে Certificate of Eligibility (COE) নিতে হবে (৩ মাস সময় লাগে)। এরপর Japan Embassy Dhaka তে ভিসা আবেদন। ভিসা ফি প্রায় ৩০০০ টাকা। প্রসেসিং সময় ৫-১০ কর্মদিবস। ৩ মাসের বেশি স্টে হলে জাপানে পৌঁছে Residence Card নিতে হবে। ভাষা স্কুল, ব্যাচেলর, মাস্টার্স, পিএইচডি সব স্তরের জন্য একই ভিসা।",
+    "metadata": {
+      "country": "Japan",
+      "topic": "visa_process",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.bd.emb-japan.go.jp/itpr_en/visa_index.html",
+      "source_name": "Embassy of Japan in Bangladesh"
+    }
+  },
+  {
+    "id": "japan_mext",
+    "text": "MEXT Scholarship (Monbukagakusho): জাপান সরকারের ফুল ফান্ডেড স্কলারশিপ। ৩ ধরনের প্রধান: Research Student (মাস্টার্স/পিএইচডি), Undergraduate, College of Technology। বাংলাদেশ থেকে আবেদন Japan Embassy Dhaka এর মাধ্যমে। কভার করে: টিউশন, মাসিক ¥১৪৩,০০০-১৪৫,০০০ (প্রায় ১.১ লাখ টাকা), রিটার্ন এয়ার ফেয়ার, ভিসা। যোগ্যতা: ব্যাচেলরের জন্য HSC পাশ (৩৫ বছর নিচে), মাস্টার্সের জন্য ব্যাচেলর ডিগ্রি (CGPA 3.0+)। আবেদন এপ্রিল-মে। জাপানি ভাষা জানা আবশ্যক নয় কিন্তু সুবিধা।",
+    "metadata": {
+      "country": "Japan",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "all",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://www.bd.emb-japan.go.jp/itpr_en/00_000090.html",
+      "source_name": "Embassy of Japan in Bangladesh"
+    }
+  },
+  {
+    "id": "japan_tuition_living",
+    "text": "জাপানে ইন্টারন্যাশনাল টিউশন: ন্যাশনাল ইউনিভার্সিটি (Tokyo, Kyoto, Osaka) বছরে ¥৫৩৫,৮০০ (প্রায় ৪.২ লাখ টাকা), অ্যাডমিশন ফি একবার ¥২৮২,০০০। প্রাইভেট ইউনিভার্সিটি বছরে ¥৮০০,০০০ - ১,৫০০,০০০ (৬-১২ লাখ টাকা)। জীবনযাত্রা টোকিওতে মাসিক ¥১২০,০০০-১৫০,০০০ (১-১.২ লাখ টাকা), ছোট শহরে ¥৮০,০০০-১০০,০০০। ইন্টারন্যাশনাল স্টুডেন্টদের জন্য টিউশন ৩০% - ১০০% ছাড় পাওয়া যায় অনেক ন্যাশনাল ইউনিভার্সিটিতে।",
+    "metadata": {
+      "country": "Japan",
+      "topic": "tuition",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.studyinjapan.go.jp/en/planning/about-cost/",
+      "source_name": "Study in Japan"
+    }
+  },
+  {
+    "id": "japan_work_visa",
+    "text": "জাপানে পড়া শেষ করলে Job-Hunting Visa (Designated Activities visa) ১ বছর পর্যন্ত, আরো ১ বছর এক্সটেনশন। চাকরি পেলে Engineer/Specialist in Humanities/International Services ভিসায় ট্রান্সফার। ৫ বছর কাজের পর PR এর জন্য আবেদন করা যায়। জাপানি ভাষা (JLPT N2/N1) থাকলে সুযোগ অনেক বেশি। IT সেক্টরে ইংরেজি জানলেই চলে এমন কোম্পানি (Rakuten, Mercari, Line) বাড়ছে। ন্যূনতম বেতন প্রতি ঘন্টা ¥১০৫০ (টোকিও, ২০২৪)।",
+    "metadata": {
+      "country": "Japan",
+      "topic": "work_visa",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.moj.go.jp/isa/",
+      "source_name": "Immigration Services Agency of Japan"
+    }
+  },
+  {
+    "id": "japan_top_universities",
+    "text": "জাপানের টপ ইউনিভার্সিটি: University of Tokyo (Todai), Kyoto University, Osaka University, Tokyo Institute of Technology (Tokyo Tech), Tohoku University। এই ৭টি 'Imperial Universities' বিশ্বমানের। ইংরেজি মাধ্যম প্রোগ্রাম: G30/Global 30 (Tokyo, Kyoto, Osaka, Tohoku, Nagoya, Tsukuba, Waseda, Keio, Kyushu, Hokkaido, Sophia)। বাংলাদেশি শিক্ষার্থীদের কাছে জনপ্রিয়: Ritsumeikan APU (Asia Pacific University), Kyushu Institute of Technology, Toyohashi University of Technology (স্কলারশিপ সহজ)।",
+    "metadata": {
+      "country": "Japan",
+      "topic": "universities",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.studyinjapan.go.jp/en/",
+      "source_name": "Study in Japan"
+    }
+  },
+  {
+    "id": "bd_forex_rules",
+    "text": "বাংলাদেশ ব্যাংকের নিয়ম অনুযায়ী বিদেশে পড়াশোনার জন্য শিক্ষার্থীরা প্রতি বছর সর্বোচ্চ ১২,০০০ ডলার (প্রায় ১৪.৪ লাখ টাকা) সরাসরি টিউশন ও লিভিং কস্ট বাবদ পাঠাতে পারেন। বেশি পরিমাণের জন্য বাংলাদেশ ব্যাংকের বিশেষ অনুমতি প্রয়োজন যা অথরাইজড ডিলার ব্যাংকের মাধ্যমে আবেদন করতে হয়। TT (Telegraphic Transfer) এর মাধ্যমে সরাসরি ইউনিভার্সিটিতে পাঠানো হয়। প্রয়োজনীয় কাগজপত্র: I-20/CAS/COE, TIN, ব্যাংক ফর্ম, ছাত্রের পাসপোর্ট, বাবা/মায়ের NID, বেতন প্রমাণ।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "forex_rules",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.bb.org.bd/en/index.php/mediaroom/circulars",
+      "source_name": "Bangladesh Bank"
+    }
+  },
+  {
+    "id": "bd_forex_banks",
+    "text": "বাংলাদেশে শিক্ষা বাবদ ফরেক্স রেমিটেন্সের জন্য জনপ্রিয় অথরাইজড ডিলার ব্যাংক: Standard Chartered, HSBC, EBL (Eastern Bank), Brac Bank, City Bank, Prime Bank, Dutch-Bangla, Islami Bank Bangladesh, MTB। ঢাকা, চট্টগ্রাম, সিলেটে সব বড় ব্যাংকের ফরেক্স শাখা আছে। রাজশাহী, খুলনা, বরিশাল, রংপুরে EBL, Brac, City এর নির্দিষ্ট শাখায় ফরেক্স সুবিধা। কুমিল্লা, ময়মনসিংহ, বগুড়ার প্রধান শাখায় সীমিত সেবা। ছোট জেলায় থাকলে ঢাকা/চট্টগ্রামের শাখা থেকে রিমোট প্রসেসিং করানো যায়।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "forex_banks",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.bb.org.bd/",
+      "source_name": "Bangladesh Bank"
+    }
+  },
+  {
+    "id": "bd_ielts_centers",
+    "text": "বাংলাদেশে IELTS টেস্ট দুটি সংস্থা পরিচালনা করে: British Council ও IDP। British Council টেস্ট সেন্টার: ঢাকা (STS Building, 5 Minto Road), চট্টগ্রাম (Well Park Residence, Nasirabad)। IDP সেন্টার: ঢাকা (গুলশান-২), চট্টগ্রাম (আগ্রাবাদ), সিলেট (মিরাবাজার), রাজশাহী, খুলনা (কম্পিউটার-বেইজড)। কম্পিউটার-বেইজড IELTS প্রায় প্রতিদিন উপলব্ধ, পেপার-বেইজড মাসে ৩-৪ বার। ফি সাধারণ ২২,৫০০ টাকা, UKVI ২৫,৫০০ টাকা। রেজাল্ট ৩-৫ দিনে (CBT) / ১৩ দিনে (PBT)।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "ielts_centers",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://www.britishcouncil.org.bd/exam/ielts",
+      "source_name": "British Council Bangladesh"
+    }
+  },
+  {
+    "id": "bd_consultancy_scams",
+    "text": "বাংলাদেশে ভিসা কনসাল্টেন্সি স্ক্যাম সম্পর্কে সাবধান থাকুন। সাধারণ সতর্কতা: ১০০% ভিসা গ্যারান্টি দিলে সেটা মিথ্যা - কোনো কনসাল্টেন্সি ভিসার সিদ্ধান্ত দিতে পারে না, ভিসা অফিসার দেন। অতিরিক্ত ফি (১-৫ লাখ টাকা) দাবি করলে সন্দেহ করুন। ব্যাংক স্টেটমেন্ট 'ম্যানেজ' করে দেবে বললে এটা প্রতারণা - ভিসা রিজেক্ট হবে এবং ভবিষ্যতে সমস্যা। MoFA অনুমোদিত কনসাল্টেন্সি চেক করুন। রিসিট ছাড়া টাকা দেবেন না। জনপ্রিয় বৈধ প্রতিষ্ঠান: EducationUSA (US Embassy), British Council, IDP, DAAD Information Centre, Alliance Française।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "consultancy_warning",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://mofa.gov.bd/",
+      "source_name": "Bangladesh Ministry of Foreign Affairs"
+    }
+  },
+  {
+    "id": "bd_consultancy_vs_diy",
+    "text": "কনসাল্টেন্সি বনাম DIY (নিজে আবেদন): বাংলাদেশে গড়ে কনসাল্টেন্সি ফি ৭৫ হাজার থেকে ৫ লাখ টাকা (ভিসা টাইপ ও প্যাকেজ অনুযায়ী)। DIY করলে খরচ শুধু ভিসা ফি, IELTS, ট্রান্সলেশন, নোটারি (মোট ২৫-৩৫ হাজার টাকা)। DIY সুবিধা: টাকা বাঁচে, নিজে সব প্রক্রিয়া জানেন, তথ্য সঠিক থাকে। কনসাল্টেন্সি সুবিধা: SOP লেখা, ইউনিভার্সিটি রিকমেন্ডেশন, ডকুমেন্ট চেক, ইন্টারভিউ প্রস্তুতি। প্রস্তাব: EducationUSA বা British Council এর ফ্রি সেবা নিন, কেবল SOP editing এর জন্য অভিজ্ঞ কেউ (২-৩ হাজার টাকা)।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "consultancy_warning",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://educationusa.state.gov/centers/educationusa-advising-center-dhaka",
+      "source_name": "EducationUSA Bangladesh"
+    }
+  },
+  {
+    "id": "bd_embassy_contacts",
+    "text": "ঢাকায় প্রধান দেশগুলোর দূতাবাস ও ভিসা সেন্টার: US Embassy - Madani Avenue, Baridhara (visa: ustraveldocs.com/bd); UK Visa - VFS Global Delta Life Tower, Gulshan (gov.uk); Canada Visa - VFS Global Dhaka (canada.ca); Australia Visa - VFS Global (immi.homeaffairs.gov.au); Germany Embassy - 178 Gulshan Avenue; Japan Embassy - Plot 5, Block-I, Baridhara; France Embassy - Road 108, Gulshan-2; New Zealand: Delhi এর হাই কমিশন। VFS/TLS সেন্টারে অ্যাপয়েন্টমেন্ট আগে থেকে বুক করতে হয়। ঢাকার বাইরের শিক্ষার্থীদের ভিসা প্রক্রিয়ার জন্য ঢাকায় আসতে হয়।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "embassy",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Dhaka",
+      "source": "https://mofa.gov.bd/",
+      "source_name": "Bangladesh Ministry of Foreign Affairs"
+    }
+  },
+  {
+    "id": "bd_ntrca_equivalence",
+    "text": "বিদেশি ডিগ্রি বাংলাদেশে সরকারি চাকরি বা উচ্চশিক্ষায় ব্যবহারের জন্য Equivalence Certificate প্রয়োজন। বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC) বিদেশি বিশ্ববিদ্যালয়ের ডিগ্রি সমতুল্যতা প্রদান করে। NTRCA (Non-Government Teachers' Registration & Certification Authority) শিক্ষক নিবন্ধনের জন্য। প্রয়োজনীয় কাগজপত্র: ট্রান্সক্রিপ্ট (এম্বাসি অ্যাটেস্টেড), সার্টিফিকেট, সিলেবাস, দেশের এম্বাসি থেকে ভেরিফিকেশন। প্রসেসিং ৪-৮ সপ্তাহ, ফি প্রায় ২৫০০ টাকা। মেডিকেল ডিগ্রির জন্য BMDC আলাদা রেজিস্ট্রেশন।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "credential_evaluation",
+      "cost_level": "low",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://ugc.gov.bd/",
+      "source_name": "UGC Bangladesh"
+    }
+  },
+  {
+    "id": "bd_scholarships_govt",
+    "text": "বাংলাদেশ সরকারের বিদেশে পড়াশোনার স্কলারশিপ: Prime Minister's Scholarship (PMEAT), শিক্ষা মন্ত্রণালয়ের ফেলোশিপ, ICCR (ইন্ডিয়ান কালচারাল রিলেশনস) - ভারতে পড়ার জন্য, KGSP (Korean Govt Scholarship Program), Turkiye Burslari (তুরস্ক), Chinese Government Scholarship (CSC), Russian Government Scholarship। এসব সাধারণত টিউশন + লিভিং কভার করে। আবেদন Ministry of Education (moedu.gov.bd) এর মাধ্যমে অথবা সরাসরি সংশ্লিষ্ট দেশের এম্বাসি। প্রতি বছর জানুয়ারি-মার্চে বিভিন্ন সার্কুলার আসে।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "all",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://moedu.gov.bd/",
+      "source_name": "Ministry of Education Bangladesh"
+    }
+  },
+  {
+    "id": "bd_sylhet_specific",
+    "text": "সিলেট বিভাগের শিক্ষার্থীদের জন্য বিশেষ তথ্য: IELTS - British Council এর কোনো টেস্ট সেন্টার নেই সিলেটে, IDP এর সেন্টার আছে মিরাবাজারে। বেশিরভাগ শিক্ষার্থী British Council এর টেস্টের জন্য চট্টগ্রাম বা ঢাকা যান। ফরেক্স রেমিটেন্স: সিলেটের প্রধান শাখায় HSBC, Standard Chartered, Prime Bank, EBL, City Bank সেবা দিচ্ছে। মেডিকেল টেস্ট (US/UK ভিসার জন্য) - IOM Dhaka তে যেতে হবে। US ভিসা ইন্টারভিউ - ঢাকা এম্বাসিতে। যুক্তরাজ্য পড়াশোনার জন্য সিলেটের শিক্ষার্থীদের সংখ্যা সবচেয়ে বেশি (পারিবারিক সংযোগের কারণে)।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "district_info",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Sylhet",
+      "source": "https://www.britishcouncil.org.bd/",
+      "source_name": "British Council Bangladesh"
+    }
+  },
+  {
+    "id": "bd_chittagong_specific",
+    "text": "চট্টগ্রাম বিভাগের শিক্ষার্থীদের জন্য: IELTS - British Council (Well Park Residence, Nasirabad) ও IDP (আগ্রাবাদ) - দুটোই আছে। ফরেক্স - প্রায় সব বড় ব্যাংকের চট্টগ্রামে ফরেক্স শাখা (আগ্রাবাদ, GEC, চেরাগী পাহাড়)। মেডিকেল টেস্ট (US/UK ভিসা) - ঢাকা যেতে হয় (IOM)। জাপান এম্বাসির কনস্যুলার সেবা চট্টগ্রামে নেই - ঢাকা যেতে হবে। চট্টগ্রাম বিশ্ববিদ্যালয় (CU), BUET, CUET এর শিক্ষার্থীরা পড়াশোনার সময় প্রফেসরদের রিকমেন্ডেশন বেশি পান। মেরিন/শিপিং ব্যাকগ্রাউন্ড থাকলে অস্ট্রেলিয়া, নরওয়ে, নেদারল্যান্ডের ভালো সুযোগ।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "district_info",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Chittagong",
+      "source": "https://www.britishcouncil.org.bd/",
+      "source_name": "British Council Bangladesh"
+    }
+  },
+  {
+    "id": "bd_rajshahi_khulna",
+    "text": "রাজশাহী ও খুলনা বিভাগের শিক্ষার্থীদের জন্য: IELTS - IDP এর কম্পিউটার-বেইজড টেস্ট সেন্টার আছে (২০২৩ থেকে) দুই বিভাগেই। ফি ও অ্যাভেইলেবিলিটি ঢাকার মতো। ফরেক্স - রাজশাহী ও খুলনার প্রধান শাখায় সীমিত সেবা, বড় লেনদেন ঢাকা রুট দিয়ে হয়। মেডিকেল টেস্ট ও ভিসা ইন্টারভিউ - ঢাকা যেতে হবে। বরেন্দ্র, রাবি (রাজশাহী ইউনিভার্সিটি), খুবি, KUET এর শিক্ষার্থীরা রিসার্চ বেসড মাস্টার্স/পিএইচডি এর জন্য ভালো প্রস্তুতি পান। কনসাল্টেন্সি অনেকই আছে কিন্তু ভুয়া বেশি - MoFA লিস্ট চেক করুন।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "district_info",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "Rajshahi",
+      "source": "https://www.idp.com/bangladesh/",
+      "source_name": "IDP Bangladesh"
+    }
+  },
+  {
+    "id": "bd_managing_money_abroad",
+    "text": "বিদেশে পড়াশোনার সময় অর্থ ব্যবস্থাপনার টিপস: (১) মাল্টি-কারেন্সি কার্ড নিন (Wise, Revolut, Payoneer) - কম কনভার্শন চার্জ। (২) বাংলাদেশ থেকে TT/SWIFT পাঠানোর সময় স্টুডেন্ট ব্যাংকের রেট তুলনা করুন। (৩) বিদেশে ব্যাংক অ্যাকাউন্ট খোলার আগে ফ্রি স্টুডেন্ট অ্যাকাউন্ট (HSBC, Barclays, RBC, Commonwealth) খুঁজুন। (৪) হালাল/স্টুডেন্ট ডিসকাউন্ট অ্যাপ (TooGoodToGo, UNiDAYS) ব্যবহার করুন। (৫) বাংলাদেশে টাকা পাঠানোর জন্য legal channel (Bkash Remittance, Rocket, Western Union) ব্যবহার করুন - হুন্ডি এড়িয়ে চলুন।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "money_management",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.bb.org.bd/",
+      "source_name": "Bangladesh Bank"
+    }
+  },
+  {
+    "id": "bd_sop_tips",
+    "text": "SOP (Statement of Purpose) লেখার টিপস বাংলাদেশি শিক্ষার্থীদের জন্য: (১) ৫০০-৮০০ শব্দের মধ্যে রাখুন। (২) কেন এই দেশ, এই ইউনিভার্সিটি, এই প্রফেসর - স্পেসিফিক নাম উল্লেখ করুন। (৩) ব্যাচেলর/মাস্টার্সের প্রজেক্ট, রিসার্চ, ইন্টার্নশিপ বিস্তারিত লিখুন। (৪) ফিউচার ক্যারিয়ার প্ল্যান স্পষ্ট করুন - বাংলাদেশে ফিরে কী করবেন। (৫) 'From childhood I dreamed...' মতো ক্লিশে এড়িয়ে চলুন। (৬) গ্রামারেটিক্যাল মিসটেক না থাকতে হবে - অন্তত ৩ জনকে দিয়ে চেক করান। (৭) প্রতিটি ইউনিভার্সিটির জন্য কাস্টমাইজ করুন - কপি-পেস্ট করবেন না।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "application_tips",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://educationusa.state.gov/",
+      "source_name": "EducationUSA"
+    }
+  },
+  {
+    "id": "bd_intake_seasons",
+    "text": "প্রধান দেশগুলোর ইনটেক সিজন: USA - Fall (August/September) প্রধান, Spring (January) সেকেন্ডারি; UK - September/October প্রধান, January সেকেন্ডারি, কিছু মে ইনটেক; Canada - September প্রধান, January ও May সেকেন্ডারি; Australia - February (Semester 1), July (Semester 2); Germany - Winter (October) প্রধান, Summer (April) সেকেন্ডারি; Japan - April প্রধান, October সেকেন্ডারি (ইংরেজি প্রোগ্রামে বেশি)। আবেদনের সময় ইনটেকের ৮-১২ মাস আগে থেকে শুরু করা উচিত। ভিসা প্রসেসিং ৪-১২ সপ্তাহ ধরে রাখুন।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "timeline",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://educationusa.state.gov/",
+      "source_name": "EducationUSA"
+    }
+  },
+  {
+    "id": "bd_ielts_prep",
+    "text": "IELTS প্রস্তুতির টিপস: টার্গেট স্কোর অনুযায়ী প্রস্তুতি: US ইউনিভার্সিটি সাধারণত ৬.৫+ (কিছু ৭.৫), UK ৬.০-৭.০, Canada SDS ৬.০ প্রতিটি ব্যান্ডে, Australia ৬.৫+। প্রস্তুতি সময়: ২-৩ মাস (বেসিক থেকে ৭+) বা ১ মাস (৭ থেকে ৮+)। ফ্রি রিসোর্স: British Council LearnEnglish, IELTS Liz (YouTube), Cambridge IELTS Books 15-18, Simon IELTS। পেইড কোর্স: Mentors, Saifur's, EBC Global (ঢাকা)। মক টেস্ট আবশ্যক - IDP ফ্রি মক দেয়। Speaking এ বাংলা টান কমাতে প্রতিদিন ইংরেজিতে কথা বলুন।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "ielts_prep",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.britishcouncil.org.bd/",
+      "source_name": "British Council Bangladesh"
+    }
+  },
+  {
+    "id": "bd_visa_reject_tips",
+    "text": "ভিসা রিজেকশন এড়ানোর টিপস: (১) স্পষ্ট স্টাডি প্ল্যান - কেন এই কোর্স, ক্যারিয়ার গোল কী। (২) সলিড ফান্ডিং সোর্স - স্পনসরের আয়ের স্থিতিশীল প্রমাণ, শেষ ৬ মাসের ব্যাংক স্টেটমেন্টে হঠাৎ ডিপোজিট এড়িয়ে চলুন। (৩) দেশে ফিরে আসার শক্তিশালী কারণ - পারিবারিক সংযোগ, প্রপার্টি, বিজনেস, চাকরির অফার। (৪) সব কাগজপত্র সাজানো ও সত্যতা নিশ্চিত। (৫) ইন্টারভিউতে সংক্ষিপ্ত ও নির্দিষ্ট উত্তর। কখনো মিথ্যা তথ্য দেবেন না - ধরা পড়লে ৫-১০ বছর ব্যান হতে পারে। রিজেক্ট হলে কারণ জেনে আবার আবেদন সম্ভব (সাধারণত পরবর্তী ইনটেকে)।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "visa_tips",
+      "cost_level": "all",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://travel.state.gov/",
+      "source_name": "US Department of State"
+    }
+  },
+  {
+    "id": "bd_health_insurance_abroad",
+    "text": "বিদেশে স্বাস্থ্য বীমা: US - $১০০০-২৫০০/বছর বাধ্যতামূলক (ইউনিভার্সিটির প্ল্যান বা বাইরের); UK - IHS £৭৭৬/বছর ভিসার সাথে (NHS পূর্ণ সুবিধা); Canada - প্রভিন্স অনুযায়ী (BC তে MSP, Ontario তে UHIP), CAD ৭০০-১০০০/বছর; Australia - OSHC AUD ৫০০-৭০০/বছর ভিসার সাথে; Germany - পাবলিক ইনস্যুরেন্স (TK, AOK) €১১০/মাস; Japan - National Health Insurance ¥২০,০০০/বছর (৩০% পেশেন্ট, ৭০% সরকার)। ট্রাভেল ইনস্যুরেন্স (bd থেকে যাওয়ার সময় ১ মাসের) প্রয়োজন - Green Delta, Reliance বীমা থেকে ৫-৮ হাজার টাকা।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "health_insurance",
+      "cost_level": "medium",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.iso.com/",
+      "source_name": "ISO Student Health Insurance"
+    }
+  },
+  {
+    "id": "bd_low_budget_options",
+    "text": "সীমিত বাজেটে (৫ লাখ টাকার কম বাৎসরিক) বিদেশে পড়ার বিকল্প: (১) জার্মানি - পাবলিক ইউনিভার্সিটিতে টিউশন ফ্রি, শুধু লিভিং কস্ট €৯৩৪/মাস। (২) নরওয়ে - পাবলিক ইউনিভার্সিটিতে টিউশন ফ্রি (২০২৩ থেকে non-EU এর জন্য ফি এসেছে, কিন্তু কিছু প্রোগ্রামে এখনো ফ্রি)। (৩) চীন - CSC স্কলারশিপে ফুল ফান্ডিং। (৪) মালয়েশিয়া - টিউশন RM 15-25k/বছর (৩-৫ লাখ টাকা)। (৫) রাশিয়া - সরকারি স্কলারশিপ ও কম টিউশন। (৬) তুরস্ক - Turkiye Burslari স্কলারশিপ ফুল ফান্ডেড। (৭) ইন্ডিয়া - ICCR স্কলারশিপ। ফান্ডেড পিএইচডি সবচেয়ে ভালো অপশন - প্রায় সব দেশে সম্ভব।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "low_budget",
+      "cost_level": "low",
+      "education_level": "all",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.daad.de/",
+      "source_name": "DAAD"
+    }
+  },
+  {
+    "id": "bd_medical_students_pathways",
+    "text": "মেডিকেল/ডেন্টাল শিক্ষার্থীদের জন্য বিদেশে বিকল্প: MBBS/BDS পাশ করার পর: (১) USMLE (US) - Step 1 ($১০৩৫), Step 2 CK ($১০৩৫), Step 3 - Residency Match এর জন্য। (২) PLAB (UK) - Part 1 £২৪৭, Part 2 £৯৩৪ - GMC রেজিস্ট্রেশন। (৩) MCCQE (Canada) - কমপ্লেক্স, MCC এক্সাম ও রেসিডেন্সি। (৪) AMC (Australia) - Standard বা Competent Authority Pathway। (৫) ECFMG সার্টিফিকেশন সব দেশের জন্য দরকার। মাস্টার্স/পিএইচডি (রিসার্চ) - সরাসরি বিদেশে সম্ভব, ক্লিনিক্যাল প্র্যাকটিস আলাদা লাইসেন্সিং।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "medical_pathway",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.ecfmg.org/",
+      "source_name": "ECFMG"
+    }
+  },
+  {
+    "id": "bd_engineering_pathways",
+    "text": "বাংলাদেশি ইঞ্জিনিয়ারিং ছাত্রদের জন্য জনপ্রিয় পথ: (১) US - MS in CS/EE/ME - Fall admission, GRE (optional এখন অনেক ইউনি), TOEFL/IELTS। TA/RA ফান্ডিং সহজ। BUET, RUET, KUET, CUET, IUT, MIST ছাত্রদের কাছে জনপ্রিয়। (২) Germany - TU9 (Technical universities) - RWTH Aachen, TU Munich, TU Berlin। ইংরেজি প্রোগ্রাম প্রচুর। (৩) Canada - Waterloo, UBC, Toronto - কো-অপ প্রোগ্রাম। (৪) Japan - Tokyo Tech, Kyoto - MEXT স্কলারশিপ। (৫) Australia - Melbourne, UNSW, Monash। CSE/EEE ছাত্রদের জন্য সবচেয়ে বেশি ফান্ডিং সুযোগ, Mechanical/Civil তুলনামূলক কঠিন।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "engineering_pathway",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://educationusa.state.gov/",
+      "source_name": "EducationUSA"
+    }
+  },
+  {
+    "id": "bd_business_pathways",
+    "text": "ব্যবসা প্রশাসন ছাত্রদের জন্য (BBA, MBA): (১) US MBA - GMAT/GRE, ২-৫ বছরের কাজের অভিজ্ঞতা - Harvard, Wharton, Stanford, Booth টপ। কম টিয়ার MBA (Texas, Ohio, Florida) সাশ্রয়ী। (২) UK MBA - ১ বছরের, LBS, Oxford Saïd, Cambridge Judge, Warwick, Cranfield জনপ্রিয়। (৩) Canada MBA - Rotman, Ivey, Schulich, Sauder। (৪) Master in Management (MiM) - অভিজ্ঞতা ছাড়া, ইউরোপে জনপ্রিয় (HEC Paris, ESSEC, ESADE, ESCP, WHU)। MBA খরচ ৪০-৮০ লাখ টাকা। বাংলাদেশ থেকে বিশ্ব ব্যাংক Africa Business Institute বা IFC এর ফান্ডিং সুযোগ আছে।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "business_pathway",
+      "cost_level": "high",
+      "education_level": "bachelors",
+      "fully_funded": false,
+      "district_specific": "null",
+      "source": "https://www.mba.com/",
+      "source_name": "GMAC (MBA)"
+    }
+  },
+  {
+    "id": "canada_top_scholarships",
+    "text": "কানাডার প্রধান স্কলারশিপ: (১) Vanier Canada Graduate Scholarships - পিএইচডি, CAD ৫০,০০০/বছর, ৩ বছর। (২) Banting Postdoctoral Fellowships - পোস্টডক, CAD ৭০,০০০/বছর। (৩) Trudeau Foundation - সোশ্যাল সায়েন্স পিএইচডি। (৪) Ontario Graduate Scholarship (OGS) - প্রভিন্সিয়াল। (৫) University-specific: UBC's IMES, Waterloo's IMSA, McGill Fellowships, Toronto's Trudeau, Dalhousie President's Award। বাংলাদেশি ছাত্রদের জন্য পিএইচডিতে TA/RA + এক্সটার্নাল ফান্ডিং কম্বাইন করলে ফুল ফান্ডিং সম্ভব।",
+    "metadata": {
+      "country": "Canada",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "phd",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://vanier.gc.ca/",
+      "source_name": "Vanier Canada"
+    }
+  },
+  {
+    "id": "bd_pm_scholarship",
+    "text": "Prime Minister's Fellowship (বাংলাদেশ সরকার): বাংলাদেশি নাগরিকদের বিদেশে উচ্চশিক্ষার জন্য মেধা-ভিত্তিক পূর্ণ ফান্ডেড স্কলারশিপ। ২ ধরনের: (১) মাস্টার্স (সর্বোচ্চ ২ বছর), (২) পিএইচডি (সর্বোচ্চ ৪ বছর)। কভার করে টিউশন, লিভিং এলাউন্স, বিমান ভাড়া, বই-খাতা। যোগ্যতা: বাংলাদেশি নাগরিক, ব্যাচেলর/মাস্টার্স ৩.৫+ CGPA, IELTS/TOEFL, বিদেশি ইউনিভার্সিটি থেকে অ্যাকসেপ্টেন্স। প্রতি বছর জুন-জুলাইয়ে সার্কুলার। শর্ত: পড়া শেষে ৫ বছর সরকারি সেবায় থাকতে হবে।",
+    "metadata": {
+      "country": "Bangladesh",
+      "topic": "scholarship",
+      "cost_level": "low",
+      "education_level": "masters",
+      "fully_funded": true,
+      "district_specific": "null",
+      "source": "https://pmeat.gov.bd/",
+      "source_name": "Prime Minister's Education Assistance Trust"
+    }
+  }
+]

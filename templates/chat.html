@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block title %}AI চ্যাট — NexStep BD{% endblock %}
+
+{% block content %}
+<div class="app-shell container">
+
+  <aside class="side-nav" id="sidebar">
+    <h3>Navigation</h3>
+    <div class="side-nav-list">
+      <a href="{{ url_for('index') }}">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/></svg>
+        হোম
+      </a>
+      <a href="{{ url_for('readiness') }}">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v6H3zM3 15h18v6H3z"/><path d="M9 9v6"/></svg>
+        রেডিনেস রিপোর্ট
+      </a>
+      <a href="{{ url_for('chat') }}" class="active">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H7l-3 3z"/></svg>
+        AI চ্যাট
+      </a>
+      <a href="{{ url_for('about') }}">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5"/></svg>
+        সম্পর্কে
+      </a>
+    </div>
+
+    <h3>আপনার প্রোফাইল</h3>
+    <div class="profile-list">
+      <div><span>জেলা</span><strong>{{ profile.district }}</strong></div>
+      <div><span>যোগ্যতা</span><strong>{{ profile.education_level }}</strong></div>
+      <div><span>বাজেট</span><strong>{{ profile.budget_level }}</strong></div>
+      <div><span>দেশ</span><strong>{{ profile.target_country }}</strong></div>
+      <div><span>বিষয়</span><strong>{{ profile.field_of_study }}</strong></div>
+      <div><span>ইংরেজি</span><strong>{{ profile.english_test }}</strong></div>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="btn btn-outline btn-sm" href="{{ url_for('index') }}">প্রোফাইল বদলান</a>
+      <button class="btn btn-outline btn-sm" id="btnReset">সংলাপ রিসেট</button>
+      <a class="btn btn-outline btn-sm" href="{{ url_for('api_export') }}">চ্যাট ডাউনলোড</a>
+    </div>
+
+    <div class="feedback-block">
+      <div style="font-size:12.5px;color:var(--muted);margin-top:8px">এই সেবা কেমন?</div>
+      <div class="rating" id="rating">
+        {% for i in range(1,6) %}
+        <button class="star" data-val="{{ i }}" aria-label="{{ i }} স্টার">☆</button>
+        {% endfor %}
+      </div>
+      <div id="fbMsg" class="feedback-msg"></div>
+    </div>
+  </aside>
+
+  <section class="chat-main">
+    <div class="chat-heading">
+      <div>
+        <div class="title">AI Assistant · Gemma</div>
+        <div class="subtitle">আপনার প্রোফাইল অনুযায়ী কাস্টমাইজড উত্তর</div>
+      </div>
+      <div class="subtitle" style="display:flex;align-items:center;gap:6px">
+        <span style="width:8px;height:8px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 4px rgba(16,185,129,.2)"></span>
+        অনলাইন
+      </div>
+    </div>
+
+    <div class="chat-window" id="chatWindow">
+      <div class="msg bot">
+        <div class="msg-bubble">
+          আসসালামু আলাইকুম! আমি NexStep BD-এর AI কোপাইলট। আপনার প্রোফাইল অনুযায়ী পরামর্শ দিতে প্রস্তুত।
+          নিচের কুইক অ্যাকশন চাপুন অথবা প্রশ্ন লিখুন।
+        </div>
+      </div>
+      {% for m in history %}
+        <div class="msg {{ 'user' if m.role == 'user' else 'bot' }}">
+          <div class="msg-bubble">{{ m.message }}</div>
+          {% if m.sources %}
+            <div class="msg-sources">
+              {% for s in m.sources %}
+                {% if s.url %}
+                  <a class="source-chip" href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a>
+                {% else %}
+                  <span class="source-chip">{{ s.name }}</span>
+                {% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+
+    <div class="quick-actions">
+      <button class="chip" data-action="budget">খরচ হিসাব</button>
+      <button class="chip" data-action="scholarships">স্কলারশিপ ম্যাচ</button>
+      <button class="chip" data-action="timeline">টাইমলাইন</button>
+      <button class="chip" data-ask="কনসাল্টেন্সি নাকি নিজে আবেদন করব? পার্থক্য কী?">কনসাল্টেন্সি vs DIY</button>
+      <button class="chip" data-ask="আমার প্রোফাইল অনুযায়ী কোন ইউনিভার্সিটি ভালো হবে?">ইউনিভার্সিটি সাজেশন</button>
+    </div>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <textarea id="msgInput" rows="1" placeholder="প্রশ্ন লিখুন বা মাইক চাপুন…" required></textarea>
+      <button type="button" class="btn btn-mic" id="micBtn" aria-label="ভয়েস ইনপুট" title="বাংলায় বলুন">
+        <span id="micIcon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 12a7 7 0 0014 0M12 19v3"/></svg>
+        </span>
+      </button>
+      <button type="submit" class="btn btn-primary" id="sendBtn">পাঠান</button>
+    </form>
+    <div id="micStatus" class="mic-status" hidden></div>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

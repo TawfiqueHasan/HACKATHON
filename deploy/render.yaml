@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: study-abroad-navigator
+    runtime: python
+    plan: starter
+    buildCommand: "pip install -r requirements.txt && python knowledge_base.py --rebuild"
+    startCommand: "gunicorn app:app --workers 2 --threads 2 --timeout 120 --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: FLASK_ENV
+        value: production
+    healthCheckPath: /health

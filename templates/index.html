@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+{% block title %}NexStep BD — Study Abroad Without the Confusion{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-copy stagger">
+      <span class="eyebrow"><span class="dot"></span> Powered by Gemma · বাংলায়</span>
+      <h1>
+        Study Abroad<br>
+        <span class="grad">Without the Confusion.</span>
+      </h1>
+      <p class="lede">
+        ভর্তি, স্কলারশিপ ও ভিসার জটিল ইংরেজি তথ্য মুহূর্তেই সহজ বাংলা অ্যাকশন প্ল্যানে —
+        আপনার প্রোফাইল অনুযায়ী কাস্টমাইজড, অফিসিয়াল সোর্স দ্বারা যাচাইকৃত।
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#profile">Start Your Application Review →</a>
+        <a class="btn btn-outline" href="{{ url_for('about') }}">See how it works</a>
+      </div>
+
+      <div class="hero-badges">
+        <span><span class="check">✓</span> ৭টি দেশ কভার</span>
+        <span><span class="check">✓</span> ১০০% বাংলায় উত্তর</span>
+        <span><span class="check">✓</span> অফিসিয়াল সোর্স সাইটেশন</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="floaters">
+        <div class="floater f1" title="পাসপোর্ট">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/>
+          </svg>
+        </div>
+        <div class="floater f2" title="গ্র্যাজুয়েশন">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="floater f3" title="ভিসা স্ট্যাম্প">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>
+          </svg>
+        </div>
+        <div class="floater f4" title="প্লেন">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12l20-7-7 20-3-9-10-4z"/>
+          </svg>
+        </div>
+        <div class="floater f5" title="AI">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>
+          </svg>
+        </div>
+      </div>
+      <svg class="ai-nodes" viewBox="0 0 400 380" preserveAspectRatio="none" style="width:100%;height:100%;position:absolute;inset:0">
+        <defs>
+          <linearGradient id="ln" x1="0" x2="1">
+            <stop offset="0%" stop-color="#4f46e5" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#6366f1" stop-opacity=".7"/>
+            <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M60 60 Q200 40 340 100" stroke="url(#ln)" stroke-width="1.5" fill="none"/>
+        <path d="M340 100 Q220 200 60 260" stroke="url(#ln)" stroke-width="1.5" fill="none"/>
+        <path d="M60 260 Q200 300 340 300" stroke="url(#ln)" stroke-width="1.5" fill="none"/>
+        <path d="M200 200 Q100 260 60 60"  stroke="url(#ln)" stroke-width="1.5" fill="none"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="profile" style="padding-bottom:60px">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h2 style="font-size:26px;letter-spacing:-.015em;margin-bottom:10px">শুরু করুন</h2>
+      <p class="lede" style="margin-bottom:22px">
+        নিচের ৬টি প্রশ্নের উত্তর দিন — আপনার জন্য কাস্টমাইজড রেডিনেস রিপোর্ট, স্কলারশিপ ম্যাচ, বাজেট এবং AI চ্যাট আনলক হবে।
+      </p>
+      <div class="stagger" style="display:grid;gap:12px">
+        <div class="card" style="padding:16px;display:flex;gap:12px;align-items:center">
+          <span class="brand-mark" style="width:38px;height:38px;font-size:14px">১</span>
+          <div><strong>প্রোফাইল দিন</strong><div style="color:var(--muted);font-size:13.5px">জেলা, বাজেট, বিষয়, দেশ</div></div>
+        </div>
+        <div class="card" style="padding:16px;display:flex;gap:12px;align-items:center">
+          <span class="brand-mark" style="width:38px;height:38px;font-size:14px">২</span>
+          <div><strong>রেডিনেস স্কোর পান</strong><div style="color:var(--muted);font-size:13.5px">কী কী প্রস্তুত, কী কী বাকি</div></div>
+        </div>
+        <div class="card" style="padding:16px;display:flex;gap:12px;align-items:center">
+          <span class="brand-mark" style="width:38px;height:38px;font-size:14px">৩</span>
+          <div><strong>AI-এর সাথে কথা বলুন</strong><div style="color:var(--muted);font-size:13.5px">যেকোনো প্রশ্ন — বাংলায় উত্তর</div></div>
+        </div>
+      </div>
+    </div>
+
+    <form class="card glass profile-form" method="POST" action="{{ url_for('set_profile') }}">
+      <h2>আপনার প্রোফাইল</h2>
+      <p class="form-sub">শুরু করতে ৩০ সেকেন্ডেরও কম লাগবে।</p>
+
+      <div class="field">
+        <label for="district">জেলা</label>
+        <select id="district" name="district" required>
+          <option value="">— জেলা বাছুন —</option>
+          {% for d in districts %}<option value="{{ d }}">{{ d }}</option>{% endfor %}
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="education_level">বর্তমান শিক্ষাগত যোগ্যতা</label>
+        <select id="education_level" name="education_level" required>
+          <option value="">— বাছুন —</option>
+          {% for e in education_levels %}<option value="{{ e }}">{{ e }}</option>{% endfor %}
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="budget_level">বাজেট</label>
+        <select id="budget_level" name="budget_level" required>
+          <option value="">— বাছুন —</option>
+          <option value="Low">Low (৫ লাখ টাকার নিচে)</option>
+          <option value="Medium">Medium (৫-২০ লাখ টাকা)</option>
+          <option value="High">High (২০ লাখ+ টাকা)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="target_country">টার্গেট দেশ</label>
+        <select id="target_country" name="target_country" required>
+          <option value="">— দেশ বাছুন —</option>
+          {% for c in countries %}<option value="{{ c }}">{{ c }}</option>{% endfor %}
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="field_of_study">পড়ার বিষয়</label>
+        <select id="field_of_study" name="field_of_study" required>
+          <option value="">— বাছুন —</option>
+          {% for f in fields %}<option value="{{ f }}">{{ f }}</option>{% endfor %}
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="english_test">ইংরেজি পরীক্ষা</label>
+        <select id="english_test" name="english_test" required>
+          <option value="">— বাছুন —</option>
+          {% for l in english_levels %}<option value="{{ l }}">{{ l }}</option>{% endfor %}
+        </select>
+      </div>
+
+      <button class="btn btn-primary btn-block" type="submit">Start Your Application Review →</button>
+      <p class="form-note">আপনার ডেটা শুধুমাত্র এই সেশনের জন্য ব্যবহৃত হবে।</p>
+    </form>
+  </div>
+</section>
+{% endblock %}

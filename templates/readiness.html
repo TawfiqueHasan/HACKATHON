@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+{% block title %}রেডিনেস রিপোর্ট — NexStep BD{% endblock %}
+
+{% block content %}
+<div class="app-shell container">
+
+  <aside class="side-nav">
+    <h3>Navigation</h3>
+    <div class="side-nav-list">
+      <a href="{{ url_for('index') }}">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/></svg>
+        হোম
+      </a>
+      <a href="{{ url_for('readiness') }}" class="active">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v6H3zM3 15h18v6H3z"/><path d="M9 9v6"/></svg>
+        রেডিনেস রিপোর্ট
+      </a>
+      <a href="{{ url_for('chat') }}">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H7l-3 3z"/></svg>
+        AI চ্যাট
+      </a>
+      <a href="{{ url_for('about') }}">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5"/></svg>
+        সম্পর্কে
+      </a>
+    </div>
+
+    <h3>আপনার প্রোফাইল</h3>
+    <div class="profile-list">
+      <div><span>জেলা</span><strong>{{ profile.district }}</strong></div>
+      <div><span>যোগ্যতা</span><strong>{{ profile.education_level }}</strong></div>
+      <div><span>বাজেট</span><strong>{{ profile.budget_level }}</strong></div>
+      <div><span>দেশ</span><strong>{{ profile.target_country }}</strong></div>
+      <div><span>বিষয়</span><strong>{{ profile.field_of_study }}</strong></div>
+      <div><span>ইংরেজি</span><strong>{{ profile.english_test }}</strong></div>
+    </div>
+    <div class="sidebar-actions">
+      <a class="btn btn-outline btn-sm" href="{{ url_for('index') }}">প্রোফাইল বদলান</a>
+    </div>
+  </aside>
+
+  <main>
+    <div class="readiness-header reveal in">
+      <div class="readiness-title">
+        <h1>Application Readiness</h1>
+        <p>{{ report.summary }}</p>
+        <p style="margin-top:8px;font-size:13.5px;color:var(--muted)">
+          টার্গেট: <strong style="color:var(--ink)">{{ profile.target_country }}</strong> ·
+          বিষয়: <strong style="color:var(--ink)">{{ profile.field_of_study }}</strong> ·
+          যোগ্যতা: <strong style="color:var(--ink)">{{ profile.education_level }}</strong>
+        </p>
+      </div>
+      <div style="justify-self:center">
+        <div class="score-ring" id="scoreRing" data-score="{{ report.score }}" style="--p: 0">
+          <div class="score-inner">
+            <div class="num" id="scoreNum">0</div>
+            <div class="lbl">READY</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="readiness-grid">
+      <section class="card">
+        <div class="section-title"><span class="dot"></span> Missing & In-Progress</div>
+        <div class="check-list stagger">
+          {% for item in report.checklist %}
+            <div class="check-item {{ item.status }}">
+              <div class="badge">
+                {% if item.status == 'done' %}✓{% elif item.status == 'warn' %}!{% else %}⚠{% endif %}
+              </div>
+              <div class="body">
+                <h4>{{ item.title }}</h4>
+                <p>{{ item.note }}</p>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-title"><span class="dot"></span> Milestone Timeline</div>
+        <ul class="timeline-v stagger" style="list-style:none">
+          {% for m in report.timeline %}
+            <li class="tl-item">
+              <strong>{{ loop.index }} · {{ m.label }}</strong>
+              <span>{{ m.note }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:20px">
+      <div class="section-title"><span class="dot"></span> Verified Sources</div>
+      <div class="sources-grid stagger">
+        {% for s in report.sources %}
+          <a class="source-card" href="{{ s.url }}" target="_blank" rel="noopener">
+            <div class="meta">
+              <span class="icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+              </span>
+              <div>
+                <div class="name">{{ s.name }}</div>
+                <div class="trust">✓ Official · {{ s.kind }}</div>
+              </div>
+            </div>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted)"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>
+        <div style="font-weight:600;font-size:15px">প্রশ্ন আছে? AI-এর সাথে বাংলায় কথা বলুন।</div>
+        <div style="color:var(--muted);font-size:13.5px">আপনার প্রোফাইল অনুযায়ী কাস্টম উত্তর, অফিসিয়াল সোর্স সহ।</div>
+      </div>
+      <a class="btn btn-primary" href="{{ url_for('chat') }}">AI চ্যাট শুরু করুন →</a>
+    </section>
+  </main>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // Animate the score ring
+  (function () {
+    const ring = document.getElementById('scoreRing');
+    const num  = document.getElementById('scoreNum');
+    if (!ring || !num) return;
+    const target = parseInt(ring.dataset.score, 10) || 0;
+    const bnDigits = ["০","১","২","৩","৪","৫","৬","৭","৮","৯"];
+    const toBn = n => String(n).split('').map(d => bnDigits[+d] ?? d).join('');
+    let cur = 0;
+    const step = Math.max(1, Math.round(target / 40));
+    const int = setInterval(() => {
+      cur = Math.min(target, cur + step);
+      ring.style.setProperty('--p', cur);
+      num.textContent = toBn(cur) + '%';
+      if (cur >= target) clearInterval(int);
+    }, 24);
+  })();
+</script>
+{% endblock %}

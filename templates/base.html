@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>{% block title %}NexStep BD — বিদেশে পড়াশোনার AI কোপাইলট{% endblock %}</title>
+  <meta name="description" content="বাংলাদেশি শিক্ষার্থীদের জন্য বিদেশে উচ্চশিক্ষা ও ভিসার AI সহকারী। Gemma দ্বারা চালিত।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="{{ url_for('index') }}">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-text">
+          NexStep BD
+          <small>Study Abroad Copilot</small>
+        </span>
+      </a>
+      <nav class="site-nav">
+        <a href="{{ url_for('index') }}" {% if request.endpoint == 'index' %}class="active"{% endif %}>হোম</a>
+        <a href="{{ url_for('readiness') }}" {% if request.endpoint == 'readiness' %}class="active"{% endif %}>রেডিনেস রিপোর্ট</a>
+        <a href="{{ url_for('chat') }}" {% if request.endpoint == 'chat' %}class="active"{% endif %}>AI চ্যাট</a>
+        <a href="{{ url_for('about') }}" {% if request.endpoint == 'about' %}class="active"{% endif %}>সম্পর্কে</a>
+      </nav>
+    </div>
+  </header>
+
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <div class="container">
+        <div class="flash-box">
+          {% for m in messages %}<div>{{ m }}</div>{% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  {% if inner_error %}
+    <main class="container error-page">
+      <h1>{{ inner_error }}</h1>
+      <p><a href="{{ url_for('index') }}">হোম পেজে ফিরে যান</a></p>
+    </main>
+  {% else %}
+    {% block content %}{% endblock %}
+  {% endif %}
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© NexStep BD — বাংলাদেশি শিক্ষার্থীদের জন্য তৈরি। Gemma দ্বারা চালিত।</p>
+      <p class="footnote">তথ্য শুধুমাত্র নির্দেশনা হিসেবে। চূড়ান্ত সিদ্ধান্তের আগে অফিসিয়াল সোর্স যাচাই করুন।</p>
+    </div>
+  </footer>
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+.env
+*.egg-info/
+.pytest_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+
+# App data
+data/*.db
+data/chroma/
+data/sessions.db-journal
+
+# Logs
+*.log
